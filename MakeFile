@@ -1,0 +1,10 @@
+CC = g++
+CFLAGS = -Wall -std=c++17
+
+all: server
+
+server: src/main.cpp
+	$(CC) $(CFLAGS) src/main.cpp -o gateway_server
+
+clean:
+	rm -f gateway_server
